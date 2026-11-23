@@ -1,0 +1,662 @@
+{
+ "version": "fw-20261123-0957-8e848f1",
+ "built": "2026-11-23T09:57:56+00:00",
+ "boards": [
+  {
+   "id": "awok-dual-c5-touch",
+   "name": "AWOK Dual C5 Touch: white port (screen chip)",
+   "chip": "esp32c5",
+   "console": "uart",
+   "untested": false,
+   "screen": true,
+   "sd": true,
+   "gps": true,
+   "band": "2g4",
+   "role": "off",
+   "notes": "AWOK Dual C5 Touch, WHITE port (screen chip, CP2102): ILI9341 + resistive touch",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 8192,
+     "path": "awok-dual-c5-touch/bootloader.bin",
+     "kind": "bootloader",
+     "size": 21776,
+     "sha256": "3eb6a93fa3791caf19ebc186ec6eff4e455f397a953288b17245060706762d7f"
+    },
+    {
+     "address": 32768,
+     "path": "awok-dual-c5-touch/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+    },
+    {
+     "address": 65536,
+     "path": "awok-dual-c5-touch/app.bin",
+     "kind": "app",
+     "size": 1608992,
+     "sha256": "f65092912577cddd66ca8f7b1155f2d9dfee59964627ceccedb517fe5389ae04"
+    }
+   ]
+  },
+  {
+   "id": "awok-dual-c5-touch-f0",
+   "name": "AWOK Dual C5 Touch: orange port (second chip)",
+   "chip": "esp32c5",
+   "console": "uart",
+   "untested": false,
+   "screen": false,
+   "sd": false,
+   "gps": true,
+   "band": "2g4",
+   "role": "node",
+   "notes": "AWOK Dual C5 Touch, ORANGE port (second chip, no screen): control it over serial or Bluetooth",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 8192,
+     "path": "awok-dual-c5-touch-f0/bootloader.bin",
+     "kind": "bootloader",
+     "size": 21776,
+     "sha256": "0537ed9158a42b386e48d88e7681b2d8c961c6804657dd6474b9e910bdc0a9e4"
+    },
+    {
+     "address": 32768,
+     "path": "awok-dual-c5-touch-f0/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+    },
+    {
+     "address": 65536,
+     "path": "awok-dual-c5-touch-f0/app.bin",
+     "kind": "app",
+     "size": 1275472,
+     "sha256": "51bc0a10a2f56b387643441eb223f2db787bc18cfbe5d1571eb4b475a5bf6280"
+    }
+   ]
+  },
+  {
+   "id": "awok-dual-c5-mini",
+   "name": "AWOK Dual C5 Mini: chip A (2.4 GHz)",
+   "chip": "esp32c5",
+   "console": "uart",
+   "untested": true,
+   "screen": false,
+   "sd": false,
+   "gps": true,
+   "band": "2g4",
+   "role": "node",
+   "notes": "AWOK Dual C5 Mini, chip A (2.4 GHz node). Pins unconfirmed: no screen/SD driven yet; GPS autoprobes RX 14 / TX 13",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 8192,
+     "path": "awok-dual-c5-mini/bootloader.bin",
+     "kind": "bootloader",
+     "size": 21776,
+     "sha256": "d5dabf7a28c2d23b8568dca354339ce97bf40bf78a5e005c1830361d7501d8bb"
+    },
+    {
+     "address": 32768,
+     "path": "awok-dual-c5-mini/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+    },
+    {
+     "address": 65536,
+     "path": "awok-dual-c5-mini/app.bin",
+     "kind": "app",
+     "size": 1275472,
+     "sha256": "d2c3f4c15855da9e6e22695a2977663830af7cfe0f813df5b4f2333a4fabb10c"
+    }
+   ]
+  },
+  {
+   "id": "awok-dual-c5-mini-b",
+   "name": "AWOK Dual C5 Mini: chip B (5 GHz)",
+   "chip": "esp32c5",
+   "console": "uart",
+   "untested": true,
+   "screen": false,
+   "sd": false,
+   "gps": true,
+   "band": "5g",
+   "role": "node",
+   "notes": "AWOK Dual C5 Mini, chip B (5 GHz node). Flash the other USB port with this one",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 8192,
+     "path": "awok-dual-c5-mini-b/bootloader.bin",
+     "kind": "bootloader",
+     "size": 21776,
+     "sha256": "26d82cdba3efe2349526dfe3fe9cccd60708c2288a8e22536fc818238a7740a5"
+    },
+    {
+     "address": 32768,
+     "path": "awok-dual-c5-mini-b/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+    },
+    {
+     "address": 65536,
+     "path": "awok-dual-c5-mini-b/app.bin",
+     "kind": "app",
+     "size": 1275472,
+     "sha256": "353f18a2eba3f1d34e0cc1f6cc0dfe06a2dd1df3e59b3f0beadac43e6d411192"
+    }
+   ]
+  },
+  {
+   "id": "jcmk-c5-wardriver",
+   "name": "JCMK C5 Wardriver",
+   "chip": "esp32c5",
+   "console": "uart",
+   "untested": false,
+   "screen": true,
+   "sd": true,
+   "gps": true,
+   "band": "dual",
+   "role": "off",
+   "notes": "JCMK C5 Wardriver (ESP32-C5-DevKitC-1 on Koko's host board): 0.96\" 160x80, SD, GPS, MAX17048, UP 9 / DOWN 8 / SELECT 1 active-high; pins from github.com/justcallmekoko/ESP32DualBandWardriver src/configs.h",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 8192,
+     "path": "jcmk-c5-wardriver/bootloader.bin",
+     "kind": "bootloader",
+     "size": 21776,
+     "sha256": "28af9f9ff6de62e49ff1da4154378cad8cd8ae37443aafc075c41260facdf7c2"
+    },
+    {
+     "address": 32768,
+     "path": "jcmk-c5-wardriver/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+    },
+    {
+     "address": 65536,
+     "path": "jcmk-c5-wardriver/app.bin",
+     "kind": "app",
+     "size": 1626816,
+     "sha256": "d288ca13329f098ade23f73a4396941bd249bd35edd092ecb9221bb56433b97f"
+    }
+   ]
+  },
+  {
+   "id": "marauder-v8",
+   "name": "JCMK Marauder v8 (C5)",
+   "chip": "esp32c5",
+   "console": "uart",
+   "untested": false,
+   "screen": true,
+   "sd": true,
+   "gps": true,
+   "band": "2g4",
+   "role": "off",
+   "notes": "JCMK Marauder v8 (ESP32-C5): ILI9341 + resistive touch, SD, GPS; touch CS 9 / I2C 5:4 / GPS 115200 seen in Locos boot log; TFT pins confirmed from official v8 image",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 8192,
+     "path": "marauder-v8/bootloader.bin",
+     "kind": "bootloader",
+     "size": 21776,
+     "sha256": "6116d87b253b850838a08288ca98847dd7a72f233c55e57af19293f16fb78148"
+    },
+    {
+     "address": 32768,
+     "path": "marauder-v8/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+    },
+    {
+     "address": 65536,
+     "path": "marauder-v8/app.bin",
+     "kind": "app",
+     "size": 1627168,
+     "sha256": "638a4c2e34cf5ed77a095d1b044da5659418ae143f92f393753c926ed2bc200a"
+    }
+   ]
+  },
+  {
+   "id": "marauder-mini-v3",
+   "name": "JCMK Marauder Mini v3 (C5)",
+   "chip": "esp32c5",
+   "console": "uart",
+   "untested": false,
+   "screen": true,
+   "sd": true,
+   "gps": true,
+   "band": "2g4",
+   "role": "off",
+   "notes": "JCMK Marauder Mini v3 (ESP32-C5, CP2102N), has GPS",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 8192,
+     "path": "marauder-mini-v3/bootloader.bin",
+     "kind": "bootloader",
+     "size": 21776,
+     "sha256": "a3a0e6358e54a6babc46668203075fa29fe92f128cd7868f3b407a2c995474c9"
+    },
+    {
+     "address": 32768,
+     "path": "marauder-mini-v3/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+    },
+    {
+     "address": 65536,
+     "path": "marauder-mini-v3/app.bin",
+     "kind": "app",
+     "size": 1607808,
+     "sha256": "60fa367a88143824a3c7c96f3dc7d6e41d46197e95e1d994716e280cb96eb943"
+    }
+   ]
+  },
+  {
+   "id": "marauder-v6",
+   "name": "JCMK Marauder v6 / v6.1",
+   "chip": "esp32",
+   "console": "uart",
+   "untested": false,
+   "screen": false,
+   "sd": false,
+   "gps": true,
+   "band": "2g4",
+   "role": "off",
+   "notes": "JCMK Marauder v6/v6.1 (classic ESP32), 2.4 GHz only",
+   "flash": {
+    "mode": "dio",
+    "freq": "40m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 4096,
+     "path": "marauder-v6/bootloader.bin",
+     "kind": "bootloader",
+     "size": 26000,
+     "sha256": "1e3988e0b2fac9297a354ac01a2d8144faa84856a6f4c18b43368efc44ce72e8"
+    },
+    {
+     "address": 32768,
+     "path": "marauder-v6/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+    },
+    {
+     "address": 65536,
+     "path": "marauder-v6/app.bin",
+     "kind": "app",
+     "size": 979408,
+     "sha256": "104128db5c5814e95017f55f6cdd808289853723c3ce035b952605d8e09d082f"
+    }
+   ]
+  },
+  {
+   "id": "marauder-v4",
+   "name": "JCMK Marauder v4 OG",
+   "chip": "esp32",
+   "console": "uart",
+   "untested": false,
+   "screen": false,
+   "sd": false,
+   "gps": true,
+   "band": "2g4",
+   "role": "off",
+   "notes": "JCMK Marauder v4 OG (classic ESP32), 2.4 GHz only",
+   "flash": {
+    "mode": "dio",
+    "freq": "40m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 4096,
+     "path": "marauder-v4/bootloader.bin",
+     "kind": "bootloader",
+     "size": 26000,
+     "sha256": "3224aa7b74e832b17966a2ac397daa6089ab804532cc778c5ec1ebc90bb16240"
+    },
+    {
+     "address": 32768,
+     "path": "marauder-v4/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+    },
+    {
+     "address": 65536,
+     "path": "marauder-v4/app.bin",
+     "kind": "app",
+     "size": 979408,
+     "sha256": "518bcd4774ccb47082e7b6666ec8ddde651454654796a0ce97d16748bf201164"
+    }
+   ]
+  },
+  {
+   "id": "lilygo-t-dongle-c5",
+   "name": "LilyGo T-Dongle C5",
+   "chip": "esp32c5",
+   "console": "usbjtag",
+   "untested": false,
+   "screen": true,
+   "sd": true,
+   "gps": true,
+   "band": "2g4",
+   "role": "off",
+   "notes": "LilyGo T-Dongle-C5 (ESP32-C5, 16 MB): GPS on the JST (UART0 RX 12 / TX 11), one button (BOOT 28)",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 8192,
+     "path": "lilygo-t-dongle-c5/bootloader.bin",
+     "kind": "bootloader",
+     "size": 21776,
+     "sha256": "b1a90e13e701825f2ea88ef4d8442ba8a545b9f3e5e61bca9a6164227d56e0f3"
+    },
+    {
+     "address": 32768,
+     "path": "lilygo-t-dongle-c5/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+    },
+    {
+     "address": 65536,
+     "path": "lilygo-t-dongle-c5/app.bin",
+     "kind": "app",
+     "size": 1601936,
+     "sha256": "8bd2ecaa33aa224d4069dc0f2d6a26129804e99468418c168958ace7b29e5a4b"
+    }
+   ]
+  },
+  {
+   "id": "biscuit-crumb",
+   "name": "Biscuit Crumb",
+   "chip": "esp32c5",
+   "console": "usbjtag",
+   "untested": false,
+   "screen": false,
+   "sd": false,
+   "gps": false,
+   "band": "dual",
+   "role": "node",
+   "notes": "Biscuit Crumb (ESP32-C5 rev v1.0, native USB): no screen, SD or GPS; a cluster node, position from the core",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 8192,
+     "path": "biscuit-crumb/bootloader.bin",
+     "kind": "bootloader",
+     "size": 21776,
+     "sha256": "8c59022b6f4347492adf79a0425612eed25a61da2e1063ec1be746932efae7c4"
+    },
+    {
+     "address": 32768,
+     "path": "biscuit-crumb/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+    },
+    {
+     "address": 65536,
+     "path": "biscuit-crumb/app.bin",
+     "kind": "app",
+     "size": 1288128,
+     "sha256": "3510c9f14ebe26068387dd8a8b83b2ad5c7ab58597fc1dbc6a0d27e7362e1287"
+    }
+   ]
+  },
+  {
+   "id": "waveshare-c5-touch-35",
+   "name": "Waveshare ESP32-C5 Touch LCD 3.5\"",
+   "chip": "esp32c5",
+   "console": "usbjtag",
+   "untested": false,
+   "screen": true,
+   "sd": true,
+   "gps": false,
+   "band": "dual",
+   "role": "off",
+   "notes": "Waveshare ESP32-C5-Touch-LCD-3.5 (32 MB, PSRAM): ST7796 + FT6336 touch; LC76G GPS (I2C) not yet supported",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 8192,
+     "path": "waveshare-c5-touch-35/bootloader.bin",
+     "kind": "bootloader",
+     "size": 21776,
+     "sha256": "b344f8146c463d070b44d59c5622403ab61a7458550b0439515dfcf7d4c6c2b3"
+    },
+    {
+     "address": 32768,
+     "path": "waveshare-c5-touch-35/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+    },
+    {
+     "address": 65536,
+     "path": "waveshare-c5-touch-35/app.bin",
+     "kind": "app",
+     "size": 1602192,
+     "sha256": "22669eded65d16f4ad9ef83f991eed7c73697a83bc161563e2151a62a5ded2fa"
+    }
+   ]
+  },
+  {
+   "id": "lilygo-t-deck-plus",
+   "name": "LilyGo T-Deck Plus",
+   "chip": "esp32s3",
+   "console": "usbjtag",
+   "untested": false,
+   "screen": true,
+   "sd": true,
+   "gps": true,
+   "band": "2g4",
+   "role": "off",
+   "notes": "LilyGo",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 0,
+     "path": "lilygo-t-deck-plus/bootloader.bin",
+     "kind": "bootloader",
+     "size": 20480,
+     "sha256": "8125874daf1355be1818c188872b2ffac13ef98cbed192f7e60cd3d52be23074"
+    },
+    {
+     "address": 32768,
+     "path": "lilygo-t-deck-plus/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+    },
+    {
+     "address": 65536,
+     "path": "lilygo-t-deck-plus/app.bin",
+     "kind": "app",
+     "size": 1328288,
+     "sha256": "add3265f22f885a274635e6e516459f8595efb3d5abbcbdc109922f1893eabef"
+    }
+   ]
+  },
+  {
+   "id": "xiao-c5-node",
+   "name": "Seeed XIAO ESP32-C5 (node)",
+   "chip": "esp32c5",
+   "console": "usbjtag",
+   "untested": false,
+   "screen": false,
+   "sd": false,
+   "gps": false,
+   "band": "dual",
+   "role": "node",
+   "notes": "Seeed",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 8192,
+     "path": "xiao-c5-node/bootloader.bin",
+     "kind": "bootloader",
+     "size": 21776,
+     "sha256": "f19d025a10275506b1126b090dda0f8873597ad25cd7ab46ffdcd9e08feac3f0"
+    },
+    {
+     "address": 32768,
+     "path": "xiao-c5-node/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+    },
+    {
+     "address": 65536,
+     "path": "xiao-c5-node/app.bin",
+     "kind": "app",
+     "size": 1246080,
+     "sha256": "0961c13408969cd3bf623e0c878858f31de4df920ff9eb6d8ce30e093b3172e5"
+    }
+   ]
+  },
+  {
+   "id": "esp32c5-devkit",
+   "name": "Generic ESP32-C5 devkit (native USB)",
+   "chip": "esp32c5",
+   "console": "usbjtag",
+   "untested": false,
+   "screen": false,
+   "sd": false,
+   "gps": false,
+   "band": "2g4",
+   "role": "off",
+   "notes": "Generic ESP32-C5 on native USB (also Biscuit Crumb / Waveshare C5), no GPS unless you wire one",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 8192,
+     "path": "esp32c5-devkit/bootloader.bin",
+     "kind": "bootloader",
+     "size": 21776,
+     "sha256": "8a0409679af3dd319781e568464e48afaa2f50aa31b3311d33bea6088958198e"
+    },
+    {
+     "address": 32768,
+     "path": "esp32c5-devkit/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+    },
+    {
+     "address": 65536,
+     "path": "esp32c5-devkit/app.bin",
+     "kind": "app",
+     "size": 1246080,
+     "sha256": "1cc28a336eb2701e9934004c42abbb822148120fde3825ccd4d8ea158ffdd86e"
+    }
+   ]
+  },
+  {
+   "id": "esp32-generic",
+   "name": "Generic ESP32 (WROOM)",
+   "chip": "esp32",
+   "console": "uart",
+   "untested": false,
+   "screen": false,
+   "sd": false,
+   "gps": false,
+   "band": "2g4",
+   "role": "off",
+   "notes": "Generic classic ESP32 (e.g. WROOM), no GPS unless you wire one",
+   "flash": {
+    "mode": "dio",
+    "freq": "40m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 4096,
+     "path": "esp32-generic/bootloader.bin",
+     "kind": "bootloader",
+     "size": 26000,
+     "sha256": "67eb99d4db68269e8f9a8187582b0d01925696cc514115dd953e2f5c7b55e98f"
+    },
+    {
+     "address": 32768,
+     "path": "esp32-generic/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+    },
+    {
+     "address": 65536,
+     "path": "esp32-generic/app.bin",
+     "kind": "app",
+     "size": 972160,
+     "sha256": "80113fae14e006f52f2785d33405eb94f37ecfc0bac9f6a14d1ac9dcc588abc1"
+    }
+   ]
+  }
+ ]
+}
