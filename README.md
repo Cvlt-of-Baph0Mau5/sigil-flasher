@@ -6,6 +6,6 @@ It flashes sigil-sense, passive wardriving firmware for ESP32, ESP32-S3 and ESP3
 the board in, press Connect, check the board it detected, confirm, and flash. You can back up the
 firmware already on the board to your computer first.
 
-Firmware: `fw-v1.0`. This repo holds only the flasher page and the built images, copied here from
+Firmware: `fw-v1.1`. This repo holds only the flasher page and the built images, copied here from
 the private firmware repo with each release. Flashing uses
 [esptool-js](https://github.com/espressif/esptool-js) (Apache-2.0).
